@@ -1,7 +1,7 @@
 import { SITE_HOSTS, type SiteId } from "./config";
 import { getPageTitle, sanitizePageUrl, sanitizeReferrer } from "./urls";
 
-export type ProjectId = "georisk" | "seven-tools" | "playsenac" | "mesa";
+export type ProjectId = "georisk" | "orbcommu" | "seven-tools" | "playsenac" | "mesa";
 export type ProjectOpenLocation = "project_cover" | "project_title" | "project_details" | "hero_award";
 type LinkParams =
   | { link_id: "projects"; destination_id: "portfolio_projects"; ui_location: "link_grid" }
@@ -24,7 +24,7 @@ export type AnalyticsEvent =
   | { name: "resume_download"; params: { asset_id: "resume_fullstack"; ui_location: "hero" | "contact" } }
   | { name: "contact_intent"; params: ContactParams };
 
-const projects = ["georisk", "seven-tools", "playsenac", "mesa"];
+const projects = ["georisk", "orbcommu", "seven-tools", "playsenac", "mesa"];
 const links: Record<string, { destination: string; locations: string[] }> = {
   projects: { destination: "portfolio_projects", locations: ["link_grid"] },
   hackathon: { destination: "georisk_story", locations: ["link_grid"] },

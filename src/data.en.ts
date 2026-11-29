@@ -34,6 +34,20 @@ export const englishProjectContent: Record<Project["id"], ProjectContent> = {
     outcome:
       "I structured the analysis around three traceable components — topography, historical water frequency, and permeability — combining spatial queries, Python rules, and explanations with LangChain/OpenAI. The project won the OpenAI Hackathon. Its classifications do not replace a technical assessment of the area.",
   },
+  orbcommu: {
+    eyebrow: "WEB PRODUCT / COMMUNITIES",
+    title: "Who was next in line when the group filled up?",
+    description: "A waiting list for WhatsApp communities. The team reviews requests and invites the next person when a spot opens up.",
+    stage: "Published web application",
+    problem: "A campaign can attract more people than a group can admit. When a spot opens up, the team needs to know who arrived first, whose request has been reviewed and who already has an invitation.",
+    approach: "People request a spot from their phones. In the dashboard, the team reviews requests in arrival order, records its decision and opens a WhatsApp conversation with the invitation ready to send.",
+    decisions: [
+      "Keep each person's original place in line when the team approves their request.",
+      "Reuse the same reservation when two operators try to invite the same person at the same time.",
+      "Record who confirmed sending the invitation and when. The invitee then has 24 hours to request entry to the group.",
+    ],
+    outcome: "The team can pick up a request and see who is waiting for review, who is ready for an invitation and whose invitation is still open.",
+  },
   "seven-tools": {
     eyebrow: "FULL STACK / BUSINESS TOOLS",
     title: "AI for everyday sales workflows.",

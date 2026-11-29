@@ -22,6 +22,70 @@
   color: #244e46;
 }
 
+.pv-commu {
+  color: #f2eefa;
+  background-color: #201a32;
+  background-image: repeating-radial-gradient(ellipse at 88% 74%, transparent 0 6.8%, #bbabff24 6.9% 7%, transparent 7.1% 9%);
+}
+
+.pv-commu .pv-brand {
+  font-family: "Bricolage Grotesque Variable", sans-serif;
+}
+
+.pv-commu-stack {
+  position: absolute;
+  top: 51%;
+  left: 50%;
+  width: 66%;
+  transform: translate(-50%, -50%) rotate(-8deg);
+  color: #251d38;
+}
+
+.pv-commu-stack::before,
+.pv-commu-stack::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 2px;
+  background: #76649e;
+  transform: rotate(14deg) translate(2%, 5%);
+}
+
+.pv-commu-stack::after {
+  background: #b1a0ff;
+  transform: rotate(7deg) translate(1%, 2%);
+}
+
+.pv-commu-ticket {
+  position: relative;
+  z-index: 1;
+  padding: 3.2cqw 4cqw 2.5cqw;
+  background: #faf2df;
+  mask: radial-gradient(circle at 0 75%, transparent 1.4cqw, black 1.5cqw) left / 51% 100% no-repeat,
+    radial-gradient(circle at 100% 75%, transparent 1.4cqw, black 1.5cqw) right / 51% 100% no-repeat;
+}
+
+.pv-commu-kicker,
+.pv-commu-stub {
+  font: 600 clamp(8px, 1.7cqw, 12px) / 1.3 monospace;
+  letter-spacing: .14em;
+}
+
+.pv-commu-ticket strong {
+  display: block;
+  font: 750 19cqw / .98 "Bricolage Grotesque Variable", sans-serif;
+  letter-spacing: -.09em;
+}
+
+.pv-commu-stub {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 1cqw;
+  padding-top: 1.5cqw;
+  border-top: 1px dashed #76649e;
+}
+
 .pv-cover--play {
   background: #d38d69;
   color: #f9eddd;

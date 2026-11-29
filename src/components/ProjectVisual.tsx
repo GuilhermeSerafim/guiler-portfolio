@@ -533,6 +533,24 @@ function MesaVisual() {
 
 export function ProjectVisual({ project }: ProjectVisualProps) {
   const { t } = useTranslation();
+  if (project.id === "orbcommu") return (
+    <div className="pv-cover pv-commu" aria-hidden="true">
+      <div className="pv-brand">
+        <img src="/images/orbcommu-mark.svg" width="25" height="25" alt="" /> OrbCommu
+      </div>
+      <div className="pv-commu-stack">
+        <div className="pv-commu-ticket">
+          <span className="pv-commu-kicker">{t("ORDEM DE CHEGADA", "ARRIVAL ORDER")}</span>
+          <strong>001</strong>
+          <div className="pv-commu-stub">
+            <span>{t("PRÓXIMO CONVITE", "NEXT INVITATION")}</span>
+            <span>↗</span>
+          </div>
+        </div>
+      </div>
+      <div className="pv-caption"><span className="pv-caption-square" /> {t("VISUAL CONCEITUAL", "CONCEPT VISUAL")}</div>
+    </div>
+  );
   if (project.id === "seven-tools") return <SevenToolsVisual />;
   if (project.id === "mesa") return <MesaVisual />;
 

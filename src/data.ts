@@ -2,7 +2,7 @@ import type { Locale } from "./i18n/locale";
 import { englishExperience, englishProjectContent } from "./data.en";
 
 export type Project = {
-  id: "georisk" | "seven-tools" | "playsenac" | "mesa";
+  id: "georisk" | "orbcommu" | "seven-tools" | "playsenac" | "mesa";
   name: string;
   category: "IA aplicada" | "Produto web" | "Landing page";
   eyebrow: string;
@@ -57,6 +57,26 @@ export const projects: Project[] = [
     demo: "https://orbtalus.vercel.app/",
     frontendGithub: "https://github.com/GuilhermeSerafim/orbtalus",
     github: "https://github.com/GuilhermeSerafim/orbtalus-api/",
+  },
+  {
+    id: "orbcommu",
+    name: "OrbCommu",
+    category: "Produto web",
+    eyebrow: "PRODUTO WEB / COMUNIDADES",
+    title: "Quem chegou primeiro quando o grupo lotou?",
+    description: "Fila de entrada para comunidades no WhatsApp. A equipe revisa cada pedido e convida a próxima pessoa quando surge uma vaga.",
+    stage: "Aplicação web publicada",
+    tags: ["Next.js", "TypeScript", "Supabase", "PostgreSQL"],
+    problem: "Uma divulgação pode trazer mais interessados do que o grupo comporta. Quando abre uma vaga, a equipe precisa saber quem chegou primeiro, quem já passou pela vistoria e quem já recebeu um convite.",
+    approach: "A pessoa pede entrada pelo celular. No painel, a equipe consulta os pedidos em ordem de chegada, registra a vistoria e abre uma conversa no WhatsApp com o convite preparado.",
+    decisions: [
+      "Preservar a posição original quando a equipe aprova o pedido na vistoria.",
+      "Reutilizar a mesma reserva quando dois operadores tentam convidar a mesma pessoa ao mesmo tempo.",
+      "Registrar quem confirmou o envio e quando. A partir desse momento, a pessoa tem 24 horas para solicitar entrada no grupo.",
+    ],
+    outcome: "A equipe consegue retomar um pedido e distinguir quem aguarda vistoria, quem já pode receber um convite e quem está no prazo de entrada.",
+    demo: "https://orbcommu.onrender.com/",
+    github: "https://github.com/GuilhermeSerafim/orbcommu",
   },
   {
     id: "seven-tools",
