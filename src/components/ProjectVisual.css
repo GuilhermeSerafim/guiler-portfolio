@@ -118,11 +118,12 @@
 }
 
 .pv-brand--geo {
-  color: #244e46;
+  color: #142e30;
 }
 
-.pv-brand-dot {
-  color: #2546ef;
+.pv-brand--geo img {
+  width: 1.45em;
+  height: 1.45em;
 }
 
 .pv-brand--play {
@@ -159,7 +160,7 @@
   left: 0;
   width: 100%;
   height: 3px;
-  background: #2546ef;
+  background: #007a80;
 }
 
 .pv-report-kicker,
@@ -200,7 +201,7 @@
 }
 
 .pv-report h3 span {
-  color: #2546ef;
+  color: #007a80;
 }
 
 .pv-report p {
@@ -229,7 +230,7 @@
 .pv-report-symbol {
   font-size: 28px;
   line-height: 1;
-  color: #2546ef;
+  color: #007a80;
 }
 
 .pv-caption {

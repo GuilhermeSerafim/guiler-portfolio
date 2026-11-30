@@ -136,16 +136,16 @@ function OrbTalusVisual() {
                 cx={x}
                 cy={y}
                 r="23"
-                fill="#2546ef"
+                fill="#007a80"
                 fillOpacity=".09"
-                stroke="#2546ef"
+                stroke="#007a80"
                 strokeOpacity=".25"
               />
               <circle
                 cx={x}
                 cy={y}
                 r="12"
-                fill="#2546ef"
+                fill="#007a80"
                 stroke="#f8f8ec"
                 strokeWidth="3"
               />
@@ -184,47 +184,34 @@ function OrbTalusVisual() {
       </svg>
 
       <div className="pv-brand pv-brand--geo">
-        <svg viewBox="0 0 28 28" fill="none">
-          <path
-            d="m14 2 11 6v12l-11 6L3 20V8L14 2Z"
-            stroke="currentColor"
-            strokeWidth="1.8"
-          />
-          <path
-            d="m3 8 11 6 11-6M14 14v12M8.5 5l11 6v6l-5.5 3-5.5-3v-6L14 8"
-            stroke="currentColor"
-            strokeWidth="1.3"
-          />
-        </svg>
-        <span>
-          OrbTalus<span className="pv-brand-dot">.</span>
-        </span>
+        <img src="/images/orbtalus-mark.svg" alt="" width="36" height="36" />
+        <span>OrbTalus</span>
       </div>
 
       <div className="pv-report">
         <div className="pv-report-kicker">
-          <span className="pv-status-dot" /> {t("INTELIGÊNCIA TERRITORIAL", "GEOSPATIAL INTELLIGENCE")}
+          <span className="pv-status-dot" /> {t("ÁGUA E ESGOTO", "WATER UTILITIES")}
         </div>
         <h3>
-          {t("Análise", "Geospatial")}
+          {t("Triagem", "Flood")}
           <br />
-          {t("geoespacial", "analysis")}<span>.</span>
+          {t("territorial", "exposure")}<span>.</span>
         </h3>
-        <p>{t("IA + dados reais", "AI + real data")}</p>
+        <p>{t("Exposição a inundações", "Preliminary screening")}</p>
         <div className="pv-report-line" />
         <div className="pv-report-footer">
           <span className="pv-report-symbol">◎</span>
           <span>
-            {t("Uma nova perspectiva", "A new perspective")}
+            {t("Entorno da", "Facility")}
             <br />
-            {t("sobre o território.", "on the landscape.")}
+            {t("instalação", "surroundings")}
           </span>
         </div>
       </div>
       <div className="pv-caption pv-caption--geo">
         <span className="pv-caption-square" /> {t("VISUAL CONCEITUAL", "CONCEPT VISUAL")}
       </div>
-      <div className="pv-coordinate">{t("TERRITÓRIO → INTELIGÊNCIA", "GEOSPATIAL DATA → INSIGHT")}</div>
+      <div className="pv-coordinate">{t("TERRITÓRIO → VISTORIA", "MAP → FIELD VISIT")}</div>
     </div>
   );
 }

@@ -17,22 +17,18 @@ type ProjectContent = Pick<
 // Project names, category keys, technologies and destinations remain in data.ts.
 export const englishProjectContent: Record<Project["id"], ProjectContent> = {
   georisk: {
-    eyebrow: "APPLIED AI / GEOSPATIAL TECHNOLOGY",
-    title: "Geospatial data. Clearer decisions.",
-    description:
-      "Flood risk analysis with maps and explanations to support decisions about an area.",
-    stage: "Geospatial analysis prototype",
-    problem:
-      "Analyzing flood risk requires bringing together information from different sources and making the reasoning clear to the people making decisions.",
-    approach:
-      "I developed the workflow that starts with an area on a map, gathers geospatial data, calculates the risk components, and presents a classification with an explanation. Next.js connects the interface to the FastAPI API and PostGIS.",
+    eyebrow: "TERRITORIAL INTELLIGENCE / WATER UTILITIES",
+    title: "What should a field team investigate first?",
+    description: "Flood exposure screening for water and wastewater teams. A map brings together evidence about the area around each facility.",
+    stage: "Geospatial screening prototype",
+    problem: "Before a site visit, a utility team needs to understand how a facility sits within the terrain and nearby waterways. A location alone tells the team little about what to check in the field.",
+    approach: "I built a workflow that starts with a representative point on the map. The team defines the surrounding area and examines terrain, waterways, land cover and past surface water to guide its investigation.",
     decisions: [
-      "Calculate a heuristic index: Python rules combine topography, historical water frequency, and permeability using fixed weights.",
-      "Separate risk calculation from explanation: LangChain and OpenAI provide context for the calculated results.",
-      "Display the index components alongside the classification and map. The index supports analysis; it does not represent a validated probability of flooding.",
+      "Show the source and date of the hydrography lookup so the team can trace the evidence for the nearest waterway.",
+      "Stop the calculation if valid hydrographic coverage is missing or the search finds no eligible body of water within 5 km.",
+      "Calculate the indicator with rules in Python and use AI to explain the factors behind the classification.",
     ],
-    outcome:
-      "I structured the analysis around three traceable components — topography, historical water frequency, and permeability — combining spatial queries, Python rules, and explanations with LangChain/OpenAI. The project won the OpenAI Hackathon. Its classifications do not replace a technical assessment of the area.",
+    outcome: "The prototype brings the preliminary indicator, its components and an explanation into one view of the surrounding area. Teams can use that evidence to plan a field visit or commission a more detailed study. The project won the OpenAI Hackathon.",
   },
   orbcommu: {
     eyebrow: "WEB PRODUCT / COMMUNITIES",
