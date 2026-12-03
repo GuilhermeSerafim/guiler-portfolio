@@ -72,7 +72,7 @@ export const projects: Project[] = [
       "Registrar quem confirmou o envio e quando. A partir desse momento, a pessoa tem 24 horas para solicitar entrada no grupo.",
     ],
     outcome: "A equipe consegue retomar um pedido e distinguir quem aguarda vistoria, quem já pode receber um convite e quem está no prazo de entrada.",
-    demo: "https://orbcommu.onrender.com/",
+    demo: "https://orbcommu.vercel.app/",
     github: "https://github.com/GuilhermeSerafim/orbcommu",
   },
   {
