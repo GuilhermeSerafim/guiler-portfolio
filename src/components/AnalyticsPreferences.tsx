@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { getConsent, isAnalyticsConfigured, setConsent, subscribeConsent } from "../analytics/client";
 import { PrivacyNotice } from "./PrivacyNotice";
+import { closeDialogOnEscape } from "./closeDialogOnEscape";
 import { useTranslation } from "../i18n";
 import "./AnalyticsPreferences.css";
 
@@ -49,7 +50,14 @@ export function AnalyticsPreferences() {
       )}
       <button ref={trigger} type="button" className="analytics-text-button" onClick={() => setOpen(true)}>{t("Preferências de privacidade", "Privacy preferences")}</button>
       <span className="analytics-feedback" role="status">{feedback}</span>
-      <dialog ref={dialog} className="analytics-dialog" aria-labelledby="analytics-preferences-title" onClose={() => setOpen(false)} onClick={event => { if (event.target === event.currentTarget) setOpen(false); }}>
+      <dialog
+        ref={dialog}
+        className="analytics-dialog"
+        aria-labelledby="analytics-preferences-title"
+        onClose={() => setOpen(false)}
+        onClick={event => { if (event.target === event.currentTarget) setOpen(false); }}
+        onKeyDown={closeDialogOnEscape}
+      >
         <div className="analytics-dialog-heading">
           <h2 id="analytics-preferences-title">{t("Preferências de privacidade", "Privacy preferences")}</h2>
           <button type="button" onClick={() => setOpen(false)} aria-label={t("Fechar preferências", "Close preferences")}>{t("Fechar", "Close")}</button>
