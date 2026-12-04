@@ -1,4 +1,4 @@
-async page => {
+async function checkPrivacyFocus(page) {
   // Run with playwright-cli run-code --filename tests/browser/privacy-focus.js
   // Navigate the runner tab to the desired preview origin before running.
   // Regression: a closed preferences panel must not request focus on page mount.

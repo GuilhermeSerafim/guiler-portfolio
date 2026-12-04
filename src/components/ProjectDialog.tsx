@@ -2,6 +2,7 @@ import { useEffect, useRef } from "react";
 import { ArrowUpRight, Github, X } from "lucide-react";
 import type { Project } from "../data";
 import { track } from "../analytics/client";
+import { closeDialogOnEscape } from "./closeDialogOnEscape";
 import { useTranslation } from "../i18n";
 import { ProjectResult } from "./ProjectResult";
 import "./ProjectDialog.css";
@@ -34,6 +35,7 @@ export function ProjectDialog({
       ref={dialog}
       className="case-dialog"
       aria-labelledby="case-title"
+      onKeyDown={closeDialogOnEscape}
       onClose={onClose}
       onClick={(event) => {
         if (event.target === event.currentTarget) onClose();
