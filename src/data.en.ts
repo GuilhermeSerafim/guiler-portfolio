@@ -5,6 +5,7 @@ type ProjectContent = Pick<
   | "eyebrow"
   | "title"
   | "description"
+  | "decisionSummary"
   | "stage"
   | "problem"
   | "approach"
@@ -19,7 +20,8 @@ export const englishProjectContent: Record<Project["id"], ProjectContent> = {
   georisk: {
     eyebrow: "TERRITORIAL INTELLIGENCE / WATER UTILITIES",
     title: "What should a field team investigate first?",
-    description: "Flood exposure screening for water and wastewater teams. A map brings together evidence about the area around each facility.",
+    description: "I built a workflow to screen water and wastewater sites for flood exposure.",
+    decisionSummary: "Python rules calculate the indicator. AI explains the result.",
     stage: "Geospatial screening prototype",
     problem: "Before a site visit, a utility team needs to understand how a facility sits within the terrain and nearby waterways. A location alone tells the team little about what to check in the field.",
     approach: "I built a workflow that starts with a representative point on the map. The team defines the surrounding area and examines terrain, waterways, land cover and past surface water to guide its investigation.",
@@ -33,7 +35,8 @@ export const englishProjectContent: Record<Project["id"], ProjectContent> = {
   orbcommu: {
     eyebrow: "WEB PRODUCT / COMMUNITIES",
     title: "Who was next in line when the group filled up?",
-    description: "A waiting list for WhatsApp communities. The team reviews requests and invites the next person when a spot opens up.",
+    description: "A waiting list for WhatsApp communities.",
+    decisionSummary: "If two team members invite the same applicant at once, the system reserves just one spot.",
     stage: "Published web application",
     problem: "A campaign can attract more people than a group can admit. When a spot opens up, the team needs to know who arrived first, whose request has been reviewed and who already has an invitation.",
     approach: "People request a spot from their phones. In the dashboard, the team reviews requests in arrival order, records its decision and opens a WhatsApp conversation with the invitation ready to send.",
@@ -47,8 +50,8 @@ export const englishProjectContent: Record<Project["id"], ProjectContent> = {
   "seven-tools": {
     eyebrow: "FULL STACK / BUSINESS TOOLS",
     title: "AI for everyday sales workflows.",
-    description:
-      "A hub of AI tools for proposals, sales diagnostics, and lead qualification.",
+    description: "I built interfaces and APIs for lead qualification.",
+    decisionSummary: "AI interprets the conversation. Each company’s rules determine the score.",
     stage: "Professional project · partial implementation",
     problem:
       "Sales operations involve tasks that depend on context: drafting proposals, identifying bottlenecks, and prioritizing opportunities. The challenge was to bring these tools into one environment for members of the SEVEN ecosystem.",
@@ -71,8 +74,8 @@ export const englishProjectContent: Record<Project["id"], ProjectContent> = {
   playsenac: {
     eyebrow: "WEB PRODUCT / SCHEDULING",
     title: "Bookings and time slots in one workflow.",
-    description:
-      "A court booking system for managing reservations, schedules, and blocked time slots.",
+    description: "I worked on the booking interface for a team project to reserve sports courts.",
+    decisionSummary: "The booking list updates after each change without a page reload.",
     stage: "Team project",
     problem:
       "Court management needs to bring together availability, bookings, and administrative blocks, with clear information for the people making reservations and managing schedules.",
@@ -89,8 +92,8 @@ export const englishProjectContent: Record<Project["id"], ProjectContent> = {
   mesa: {
     eyebrow: "FRONTEND / SALES EXPERIENCE",
     title: "From value proposition to application.",
-    description:
-      "A landing page introducing Mesa de Negócios, with a direct path to apply for a place.",
+    description: "I built the application page for Mesa de Negócios.",
+    decisionSummary: "The form opens directly on mobile and in a dialog on desktop.",
     stage: "Published landing page",
     problem:
       "The offer needed to communicate its value proposition, participation criteria, and credibility, with a clear path to apply for a place across devices.",
