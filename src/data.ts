@@ -50,7 +50,7 @@ export const projects: Project[] = [
       "Interromper o cálculo quando falta cobertura hidrográfica válida ou quando a busca não encontra um corpo d’água elegível em até 5 km.",
       "Calcular o indicador por regras em Python e usar IA para explicar os fatores que contribuíram para a classificação.",
     ],
-    outcome: "O protótipo reúne o indicador preliminar, seus componentes e a explicação em uma leitura do entorno. Com essas evidências, a equipe pode decidir o que verificar em campo ou aprofundar em estudo técnico. O projeto venceu o Hackathon OpenAI.",
+    outcome: "O protótipo reúne o indicador preliminar, seus componentes e a explicação em uma leitura do entorno. Com essas evidências, a equipe pode decidir o que verificar em campo ou aprofundar em estudo técnico. O projeto ficou em 2? lugar no Hackathon OpenAI.",
     demo: "https://orbtalus.vercel.app/",
     frontendGithub: "https://github.com/GuilhermeSerafim/orbtalus",
     github: "https://github.com/GuilhermeSerafim/orbtalus-api/",

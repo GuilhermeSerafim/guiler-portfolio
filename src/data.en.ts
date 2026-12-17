@@ -28,7 +28,7 @@ export const englishProjectContent: Record<Project["id"], ProjectContent> = {
       "Stop the calculation if valid hydrographic coverage is missing or the search finds no eligible body of water within 5 km.",
       "Calculate the indicator with rules in Python and use AI to explain the factors behind the classification.",
     ],
-    outcome: "The prototype brings the preliminary indicator, its components and an explanation into one view of the surrounding area. Teams can use that evidence to plan a field visit or commission a more detailed study. The project won the OpenAI Hackathon.",
+    outcome: "The prototype brings the preliminary indicator, its components and an explanation into one view of the surrounding area. Teams can use that evidence to plan a field visit or commission a more detailed study. The project placed second at the OpenAI Hackathon.",
   },
   orbcommu: {
     eyebrow: "WEB PRODUCT / COMMUNITIES",
