@@ -25,7 +25,7 @@ afterEach(()=>vi.unstubAllGlobals());
 
 describe("portfolio action controls", () => {
   it("opens the OrbTalus award case with one dedicated event", () => {
-    const award = elements(App({})).find(n => n.props["aria-label"] === "Conhecer o OrbTalus, 2? lugar no Hackathon OpenAI");
+    const award = elements(App({})).find(n => n.props["aria-label"] === "Conhecer o OrbTalus, 2º lugar no Hackathon OpenAI");
     expect(award).toBeDefined();
     expect(award!.type).toBe("button");
     award!.props.onClick();

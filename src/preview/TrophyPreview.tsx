@@ -57,7 +57,7 @@ export default function TrophyPreview() {
               <article className={`trophy-lab-card trophy-lab-card--${id}`} key={id}>
                 <div className="trophy-lab-card-top"><span>{id.toUpperCase()} / {name}</span><span>{library}</span></div>
                 <div className="trophy-lab-stage"><TrophyComponent replayToken={replayToken} /></div>
-                <div className="trophy-lab-caption"><span>Ideias testadas. Trabalho reconhecido.</span><strong>2? lugar no Hackathon OpenAI</strong></div>
+                <div className="trophy-lab-caption"><span>Ideias testadas. Trabalho reconhecido.</span><strong>2º lugar no Hackathon OpenAI</strong></div>
                 <p>{description}</p>
                 <a className="trophy-lab-context-link" href={`/__preview/trophy/${id}`}>Ver no portfólio <ArrowUpRight size={18} aria-hidden="true" /></a>
               </article>

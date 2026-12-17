@@ -348,18 +348,18 @@ function App({ globeSwarm = true }: { globeSwarm?: boolean }) {
                     <button
                       type="button"
                       className="hero-award-link"
-                      aria-label={t("Conhecer o OrbTalus, 2? lugar no Hackathon OpenAI", "Explore OrbTalus, second place at the OpenAI Hackathon")}
+                      aria-label={t("Conhecer o OrbTalus, 2º lugar no Hackathon OpenAI", "Explore OrbTalus, second place at the OpenAI Hackathon")}
                       onClick={() => openProject(hackathonProject, "hero_award")}
                     >
                       <span>{t("Ideias testadas. Trabalho reconhecido.", "Ideas tested. Work recognized.")}</span>
                       <strong>
-                        {t("2? lugar no Hackathon OpenAI", "2nd place at the OpenAI Hackathon")} <ArrowUpRight size={13} aria-hidden="true" />
+                        {t("2º lugar no Hackathon OpenAI", "2nd place at the OpenAI Hackathon")} <ArrowUpRight size={13} aria-hidden="true" />
                       </strong>
                     </button>
                   ) : (
                     <>
                       <span>{t("Ideias testadas. Trabalho reconhecido.", "Ideas tested. Work recognized.")}</span>
-                      <strong>{t("2? lugar no Hackathon OpenAI", "2nd place at the OpenAI Hackathon")}</strong>
+                      <strong>{t("2º lugar no Hackathon OpenAI", "2nd place at the OpenAI Hackathon")}</strong>
                     </>
                   )}
                 </div>
@@ -504,7 +504,7 @@ function App({ globeSwarm = true }: { globeSwarm?: boolean }) {
                       <span className="eyebrow">{project.eyebrow}</span>
                       {project.id === "georisk" ? (
                         <span className="project-recognition">
-                          <Trophy size={11} /> {t("2? LUGAR NO HACKATHON OPENAI", "2ND PLACE AT THE OPENAI HACKATHON")}
+                          <Trophy size={11} /> {t("2º LUGAR NO HACKATHON OPENAI", "2ND PLACE AT THE OPENAI HACKATHON")}
                         </span>
                       ) : (
                         <span className="eyebrow muted">
