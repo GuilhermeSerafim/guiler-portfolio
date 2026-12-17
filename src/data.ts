@@ -8,6 +8,7 @@ export type Project = {
   eyebrow: string;
   title: string;
   description: string;
+  decisionSummary: string;
   stage: string;
   tags: string[];
   technologies?: string[];
@@ -39,7 +40,8 @@ export const projects: Project[] = [
     category: "IA aplicada",
     eyebrow: "INTELIGÊNCIA TERRITORIAL / SANEAMENTO",
     title: "O que investigar antes de uma vistoria?",
-    description: "Triagem de exposição a inundações para equipes de água e esgoto. Um mapa reúne evidências sobre o entorno de cada instalação.",
+    description: "Desenvolvi a triagem de exposição a inundações para equipes de saneamento.",
+    decisionSummary: "Regras em Python calculam o indicador. A IA explica o resultado.",
     stage: "Protótipo de triagem territorial",
     tags: ["Next.js", "Mapbox", "FastAPI", "PostGIS"],
     technologies: ["Next.js", "TypeScript", "Mapbox GL JS", "Python", "FastAPI", "PostGIS", "LangChain"],
@@ -61,7 +63,8 @@ export const projects: Project[] = [
     category: "Produto web",
     eyebrow: "PRODUTO WEB / COMUNIDADES",
     title: "Quem chegou primeiro quando o grupo lotou?",
-    description: "Fila de entrada para comunidades no WhatsApp. A equipe revisa cada pedido e convida a próxima pessoa quando surge uma vaga.",
+    description: "Fila de espera para comunidades no WhatsApp.",
+    decisionSummary: "Se duas pessoas da equipe convidam o mesmo candidato ao mesmo tempo, o sistema reserva uma única vaga.",
     stage: "Aplicação web publicada",
     tags: ["Next.js", "TypeScript", "Supabase", "PostgreSQL"],
     problem: "Uma divulgação pode trazer mais interessados do que o grupo comporta. Quando abre uma vaga, a equipe precisa saber quem chegou primeiro, quem já passou pela vistoria e quem já recebeu um convite.",
@@ -81,8 +84,8 @@ export const projects: Project[] = [
     category: "IA aplicada",
     eyebrow: "FULL STACK / FERRAMENTAS EMPRESARIAIS",
     title: "IA aplicada à rotina comercial.",
-    description:
-      "Hub de ferramentas com IA para propostas, diagnóstico comercial e qualificação de leads.",
+    description: "Desenvolvi interfaces e APIs para qualificar leads.",
+    decisionSummary: "A IA interpreta a conversa. A pontuação segue as regras de cada empresa.",
     stage: "Projeto profissional · implementação parcial",
     tags: ["React", "TypeScript", "FastAPI", "PostgreSQL"],
     technologies: [
@@ -123,8 +126,8 @@ export const projects: Project[] = [
     category: "Produto web",
     eyebrow: "PRODUTO WEB / AGENDAMENTO",
     title: "Reservas e horários, no mesmo fluxo.",
-    description:
-      "Sistema de reservas de quadras para organizar agendamentos, horários e bloqueios.",
+    description: "Em equipe, desenvolvi a interface de reserva de quadras.",
+    decisionSummary: "A lista de reservas se atualiza a cada alteração, sem recarregar a página.",
     stage: "Projeto em equipe",
     tags: ["Java", "Spring Boot", "Angular", "SQL"],
     problem:
@@ -148,8 +151,8 @@ export const projects: Project[] = [
     category: "Landing page",
     eyebrow: "FRONT-END / EXPERIÊNCIA COMERCIAL",
     title: "Da proposta de valor à solicitação de vaga.",
-    description:
-      "Página de apresentação da Mesa de Negócios, com um caminho direto para solicitar uma vaga.",
+    description: "Criei a página de inscrição da Mesa de Negócios.",
+    decisionSummary: "No celular, o formulário abre direto. No computador, ele abre sobre a página.",
     stage: "Landing page publicada",
     tags: ["React", "TypeScript", "Tailwind CSS", "shadcn/ui"],
     problem:

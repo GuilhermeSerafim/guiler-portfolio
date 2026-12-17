@@ -530,7 +530,10 @@ function App({ globeSwarm = true }: { globeSwarm?: boolean }) {
                         <ArrowUpRight size={25} strokeWidth={1.5} />
                       </button>
                     </div>
-                    <p className="project-description">{project.description}</p>
+                    <p className="project-description">
+                      {project.description}{" "}
+                      <span className="project-decision">{project.decisionSummary}</span>
+                    </p>
                     <div className="project-bottom">
                       <div className="tags">
                         {project.tags.map((tag) => (
