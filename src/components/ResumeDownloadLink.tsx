@@ -34,7 +34,7 @@ export function ResumeDownloadLink({ location }: { location: "hero" | "contact" 
       className={`resume-download${location === "hero" ? " resume-link" : ""}`}
       href={isEnglish ? "/GuilhermeSerafim_Fullstack_EN.pdf" : "/GuilhermeSerafim_Fullstack.pdf"}
       download={isEnglish ? "Guilherme_Serafim_Fullstack_EN.pdf" : "Guilherme_Serafim_Fullstack.pdf"}
-      aria-label={requested ? t("Download solicitado. Baixar currículo novamente", "Download requested. Download Resume again") : t("Baixar currículo", "Download Resume (PDF)")}
+      aria-label={requested ? t("Download solicitado. Baixar currículo novamente", "Download requested. Download Resume again") : t("Baixar currículo", "Download résumé (PDF)")}
       title={isEnglish ? "PDF in English" : undefined}
       hrefLang={isEnglish ? "en" : "pt-BR"}
       data-feedback-state={requested ? "requested" : "idle"}
